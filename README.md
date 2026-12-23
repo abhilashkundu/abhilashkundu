@@ -39,7 +39,7 @@ LSM is the flagship product I'm building at **Asabcore Software Solutions** — 
 - **The eModule Runner** — a browser based runnerthat holds and runs all the different modules with per worker login page.
 - **The Admin Dashboard** — turns all the telemetry from a module into competence analytics: who's competent, where training is weak, which step trips people up and most importantly is powered by AI that serves as a helping hand to the EHS manager/admin, and focuses on improving the overall worker's competence. 
 
-**Live today:** a complete, demoable fire-safety module covering the full PASS technique (pull, aim, squeeze, sweep), with six videos, five Q&A segments, and a deep analytics catalog (mastery, efficiency, hesitation, engagement). Visit: **https://asabcore.com/lsm/**
+**Live today:** a complete, demoable fire-safety module covering the full PASS technique (pull, aim, squeeze, sweep), with six videos, five Q&A segments, and a deep analytics catalog (mastery, efficiency, hesitation, engagement). Visit: **https://asabcore.com/**
 
 **Why it's different:**
 - 🧑‍🚒 Built for high-risk, hands-on roles — manufacturing, mining, oil & gas, warehousing, utilities & energy, construction, aerospace & defense, fire & emergency
