@@ -50,6 +50,15 @@ LSM is the flagship product I'm building at **Asabcore Software Solutions** — 
 - 📋 Produces defensible, timestamped, per-employee competence records for audits and insurers
 - 🔒 Verified tenant isolation and no cross-customer data pooling, for security-sensitive organizations
 
+<h3 align="left">ASAB Core: my personal activity</h3>
+
+My own contributions on ASAB Core's self-hosted Forgejo, separate from the GitHub graph. Dates and counts only.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="heatmap-dark.svg">
+  <img alt="Abhilash Kundu's daily activity on ASAB Core's Forgejo over the last year" src="heatmap-light.svg" width="100%">
+</picture>
+
 <h3 align="left">Connect me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/abhilash-kundu/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shubhamsaket" height="30" width="40" /></a>
